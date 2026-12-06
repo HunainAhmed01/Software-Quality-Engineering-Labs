@@ -1,0 +1,5 @@
+Number of text inputs found: 4
+Input 1 - name: my-text
+Input 2 - name: my-disabled
+Input 3 - name: my-readonly
+Input 4 - name: my-date

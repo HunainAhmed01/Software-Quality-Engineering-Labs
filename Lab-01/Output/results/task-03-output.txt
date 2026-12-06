@@ -1,0 +1,11 @@
+Title      : Google
+Current URL: https://www.google.com/
+----------------------------------------
+Title      : Wikipedia
+Current URL: https://www.wikipedia.org/
+----------------------------------------
+Title      : Welcome to Python.org
+Current URL: https://www.python.org/
+----------------------------------------
+After 2x Back    : Google
+After 1x Forward : Wikipedia

@@ -1,0 +1,7 @@
+Site 1 Title: Google
+Site 1 URL  : https://www.google.com/
+Site 2 Title: Wikipedia
+Site 2 URL  : https://www.wikipedia.org/
+After Back   : Google
+After Forward: Wikipedia
+After Refresh: Wikipedia
